@@ -110,6 +110,21 @@ footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
 .feature.dl .button { align-self: flex-start; }
 .feature.dl .muted { font-size: 13.5px; color: var(--muted); }
 
+/* Install guides inside the iPhone and Mac download cards. */
+.steps { border-top: 1px solid var(--line); padding-top: 10px; margin-top: auto; }
+.steps summary {
+  cursor: pointer; list-style: none; position: relative; padding-right: 24px;
+  font-weight: 600; color: var(--gilt);
+}
+.steps summary::-webkit-details-marker { display: none; }
+.steps summary::after { content: "+"; position: absolute; right: 0; top: -3px; font-size: 20px; }
+.steps[open] summary::after { content: "−"; }
+.steps summary:focus-visible { outline: 2px solid var(--gilt); outline-offset: 4px; border-radius: 6px; }
+.steps ol { margin: 12px 0; padding-left: 22px; color: #d8cfee; font-size: 14.5px; }
+.steps li { margin: 0 0 8px; }
+.steps li::marker { color: var(--gilt); font-weight: 700; }
+.hero .also { color: var(--muted); font-size: 14px; margin: 14px 0 0; }
+
 .split {
   display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center;
   background: linear-gradient(135deg, #221a4e, #15102f); border: 1px solid var(--line);
